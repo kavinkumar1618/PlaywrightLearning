@@ -1,0 +1,27 @@
+{
+  "name": "playwrightlearning",
+  "version": "1.0.0",
+  "description": "Playwright e2e test with AI Capabilities",
+  "keywords": [
+    "playwright",
+    "playwright-e2e-test",
+    "playwright-mcp"
+  ],
+  "homepage": "https://github.com/kavinkumar1618/PlaywrightLearning#readme",
+  "bugs": {
+    "url": "https://github.com/kavinkumar1618/PlaywrightLearning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kavinkumar1618/PlaywrightLearning.git"
+  },
+  "license": "ISC",
+  "author": "kavin kumar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {},
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  }
+}
